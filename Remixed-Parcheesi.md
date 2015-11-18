@@ -1,0 +1,2 @@
+## Remixed Parcheesi.
+The game mechanics will be identical, except that, the rotary encoder will take the place of the dice and game pieces. The rotary encoder will move the pieces forward and backwards while down-pressing the encoder will yield a random roll. The board will consist of light that will correspond to each player. Players will experience the board responding to their inputs.
