@@ -3,7 +3,7 @@
 
 
 ### Story Documentation
-### This is a text adventure game that uses push buttons on an LCD screen to choose clear a series of directional puzzles.
+This is a text adventure game that uses push buttons on an LCD screen to choose clear a series of directional puzzles.
 
 [Background Narrative.](https://docs.google.com/document/d/1Eqe_Ag343ZnETxelKnEEj3cxhMPMIcel_rTbdHBnlHo/edit?usp=sharing)
 
