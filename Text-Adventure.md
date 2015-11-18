@@ -19,4 +19,4 @@ The output is text on the LCD.
 [LCD Code Repository](https://github.com/CarlosXViera/MTEC2280/blob/master/BankGame_FinalVersionWithStory/BankGame_FinalVersionWithStory.ino)
 
 ### Serial Code
-[Serial Code Repository](https://github.com/CarlosXViera/MTEC2280/GlitchGoneWild_FinalVersionSerial2/GlitchGoneWild_FinalVersionSerial2.ino)
+[Serial Code Repository](https://github.com/CarlosXViera/MTEC2280/blob/master/GlitchGoneWild_FinalVersionSerial2/GlitchGoneWild_FinalVersionSerial2.ino)
