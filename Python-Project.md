@@ -14,4 +14,4 @@ Carlos Viera
 
 [Python + Arduino Code](https://github.com/CarlosXViera/MTEC2280/tree/master/GGW_Python)
 
-[YT Video](https://youtu.be/rLfMoibv_Fw)
+[YT Video](https://youtu.be/NW-rK15e8wE)
